@@ -1,0 +1,21 @@
+{
+  "name": "rp2040-business-via-card",
+  "version": "0.0.1",
+  "private": true,
+  "description": "RP2040 board composed on the biscuit-boards BusinessCard clad",
+  "scripts": {
+    "dev": "tsci dev",
+    "build": "tsci build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tsci/tscircuit.biscuit-boards": "github:tscircuit/biscuit-boards#82e3bdda6a9e8e3e6fa3ebfb2b7425070cb178f8",
+    "@tscircuit/props": "^0.0.613",
+    "react": "^19.1.1",
+    "tscircuit": "^0.0.2238"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.9",
+    "typescript": "^5.9.2"
+  }
+}
